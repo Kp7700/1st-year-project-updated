@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | ShopEase</title>
+    
+    <!-- Links from your index.html -->
+    <link rel="stylesheet" href="styles.css"> 
+    <link
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet"
+        href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS for Service Layout -->
+    <style>
+        .services-section {
+            padding: 150px 11% 90px; /* Padding to clear fixed header */
+            background-color: #f7f9fb; /* Light background */
+            min-height: 70vh;
+        }
+        .services-section h2 {
+            font-size: var(--h2-font);
+            color: var(--text-color);
+            margin-bottom: 50px;
+            text-align: center;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .service-card {
+            background: var(--bg-color); /* White card background */
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .service-card i {
+            font-size: 3rem;
+            color: var(--text-color); /* Dark primary color for icons */
+            margin-bottom: 15px;
+        }
+        .service-card h5 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--text-color);
+        }
+        .service-card p {
+            font-size: var(--p-font);
+            color: var(--other-color);
+        }
+        
+        /* Simple Footer Styling (Minimalist) */
+        .footer-section {
+            background-color: var(--text-color); /* Dark background */
+            color: var(--bg-color); /* White text */
+            padding: 20px 11%;
+            text-align: center;
+            font-size: var(--p-font);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER SECTION-->
+    <header>
+        <a href="index.html" class="logo"><img src="logo.jpg" alt="ShopEase Logo"></a>
+
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#">Shop</a></li> 
+            <li><a href="services.html" class="active">Services</a></li> 
+            <li><a href="#">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="icons">
+            <a href="#"><i class="ri-search-line"></i></a>
+            <a href="login.html"><i class="ri-user-line"></i></a> 
+            <a href="cart.html"><i class="ri-shopping-cart-line"></i></a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+    </header>
+
+    <!-- SERVICES SECTION -->
+    <section class="services-section">
+        <h2>Our Exclusive Services</h2>
+        
+        <div class="services-grid">
+            
+            <!-- Service 1: Fast Delivery -->
+            <div class="service-card">
+                <i class="ri-truck-line"></i>
+                <h5>Express Shipping</h5>
+                <p>Enjoy blazing fast delivery options across the entire nation and track your order in real-time.</p>
+            </div>
+            
+            <!-- Service 2: 24/7 Support -->
+            <div class="service-card">
+                <i class="ri-customer-service-2-line"></i>
+                <h5>24/7 Priority Support</h5>
+                <p>Our dedicated customer support team is available around the clock via chat, email, and phone.</p>
+            </div>
+            
+            <!-- Service 3: Easy Returns -->
+            <div class="service-card">
+                <i class="ri-exchange-box-line"></i>
+                <h5>Hassle-Free Returns</h5>
+                <p>Return or exchange any product easily and quickly within 30 days of purchase, no questions asked.</p>
+            </div>
+            
+            <!-- Service 4: Secure Payment (NEW) -->
+            <div class="service-card">
+                <i class="ri-secure-payment-line"></i>
+                <h5>Secure Payments</h5>
+                <p>Shop with confidence. We use industry-leading encryption to protect all your transaction data.</p>
+            </div>
+            
+            <!-- Service 5: Quality Guarantee (NEW) -->
+            <div class="service-card">
+                <i class="ri-award-line"></i>
+                <h5>Quality Guarantee</h5>
+                <p>We stand by the quality of our exclusive collections, ensuring every product meets high standards.</p>
+            </div>
+            
+            <!-- Service 6: Exclusive Deals (NEW) -->
+            <div class="service-card">
+                <i class="ri-vip-diamond-line"></i>
+                <h5>Exclusive Member Deals</h5>
+                <p>Sign up to receive early access and exclusive discounts on new arrivals and seasonal offers.</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- SIMPLE FOOTER BAR (Minimalist) -->
+    <footer class="footer-section">
+        <p>&copy; 2025 ShopEase | All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript Line (for sticky header) -->
+    <script src="script.js"></script>
+</body>
+</html>

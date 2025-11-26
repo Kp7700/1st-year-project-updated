@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | ShopEase</title>
+    
+    <!-- Links from your index.html -->
+    <link rel="stylesheet" href="styles.css"> 
+    <link
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet"
+        href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS for the Login Form structure and simple footer -->
+    <style>
+        .login-section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Ensures content is centered and pushes the footer to the bottom */
+            min-height: calc(100vh - 80px); 
+            padding: 120px 11% 90px;
+            background-color: #f7f9fb; 
+        }
+        .login-card {
+            width: 100%;
+            max-width: 400px;
+            padding: 40px;
+            background: var(--bg-color); 
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+        .login-card h2 {
+            font-size: var(--h2-font);
+            color: var(--text-color);
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--other-color);
+            font-size: var(--p-font);
+        }
+        .input-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: var(--p-font);
+            box-sizing: border-box;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        .input-group input:focus {
+            border-color: var(--text-color); 
+            box-shadow: 0 0 0 2px rgba(15, 23, 42, 0.1); 
+            outline: none;
+        }
+        
+        /* Uses the standard .btn style from styles.css */
+        .login-card .btn {
+            width: 100%;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .forgot-password {
+            display: block;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: var(--main-color);
+            transition: color 0.3s;
+        }
+        .forgot-password:hover {
+            color: var(--text-color);
+        }
+
+        /* Simple Footer Styling (Minimalist) */
+        .footer-section {
+            background-color: var(--text-color); /* Dark background */
+            color: var(--bg-color); /* White text */
+            padding: 20px 11%;
+            text-align: center;
+            font-size: var(--p-font);
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER SECTION -->
+    <header>
+        <a href="index.html" class="logo"><img src="logo.jpg" alt="ShopEase Logo"></a>
+
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="services.html">Servives</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="icons">
+            <a href="#"><i class="ri-search-line"></i></a>
+            <!-- User icon is active -->
+            <a href="login.html" class="active"><i class="ri-user-line"></i></a> 
+            <a href="cart.html"><i class="ri-shopping-cart-line"></i></a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+    </header>
+    
+    <!-- LOGIN SECTION -->
+    <section class="login-section">
+        <div class="login-card">
+            <h2>Log in</h2>
+            <form action="#" method="POST">
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                
+                <button type="submit" class="btn">Login Securely</button> 
+
+                <a href="#" class="forgot-password">Forgot Password?</a>
+                
+                <p style="margin-top: 25px; color: var(--main-color);">
+                    Don't have an account? <a href="#" style="color: var(--text-color); font-weight: 600;">Sign up here</a>
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- SIMPLE FOOTER BAR -->
+    <footer class="footer-section">
+        <p>&copy; 2025 ShopEase | All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript Line (for sticky header) -->
+    <script src="script.js"></script>
+</body>
+</html>

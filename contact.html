@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | ShopEase</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet"
+        href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        .contact-section {
+            padding: 150px 11% 90px; /* Adjusted padding to clear fixed header */
+            background-color: #f7f9fb; /* Light background for the section */
+        }
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+        .contact-form h2 {
+            font-size: var(--h2-font);
+            color: var(--text-color);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--other-color);
+        }
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: var(--p-font);
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: var(--main-color);
+            outline: none;
+        }
+        /* Using the .btn style from your styles.css for the submit button */
+        .contact-form .btn {
+            width: 100%;
+            text-align: center;
+        }
+        
+        /* Footer Styling (Added to match your theme/intent) */
+        .footer-section {
+            background-color: var(--text-color); /* Dark background */
+            color: var(--bg-color); /* White text */
+            padding: 20px 11%;
+            text-align: center;
+            font-size: var(--p-font);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo"><img src="logo.jpg" alt="ShopEase Logo"></a>
+
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+
+        <div class="icons">
+            <a href="#"><i class="ri-search-line"></i></a>
+            <a href="login.html"><i class="ri-user-line"></i></a>
+            <a href="cart.html"><i class="ri-shopping-cart-line"></i></a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+    </header>
+    
+    <section class="contact-section">
+        <div class="contact-form">
+            <h2>Contact Us</h2>
+            <form action="#" method="POST">
+                <div>
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="6" placeholder="Your message" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button> 
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <p>&copy; 2025 ShopEase | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

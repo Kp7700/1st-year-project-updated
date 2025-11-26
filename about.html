@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | ShopEase</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet"
+        href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        .about-section {
+            padding: 150px 11% 90px; /* Adjusted padding to clear fixed header */
+            text-align: center;
+            background-color: var(--bg-color); /* Ensures a white/light background */
+            min-height: 70vh; /* Ensure content area is tall enough */
+        }
+        .about-section h2 {
+            font-size: var(--big-font);
+            color: var(--text-color);
+            margin-bottom: 20px;
+        }
+        .about-section p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            color: var(--other-color);
+            line-height: 1.6;
+        }
+        .footer-section {
+            background-color: var(--text-color); /* Dark background */
+            color: var(--bg-color); /* White text */
+            padding: 20px 11%;
+            text-align: center;
+            font-size: var(--p-font);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo"><img src="logo.jpg" alt="ShopEase Logo"></a>
+
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="icons">
+            <a href="#"><i class="ri-search-line"></i></a>
+            <a href="#"><i class="ri-user-line"></i></a>
+            <a href="#"><i class="ri-shopping-cart-line"></i></a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+    </header>
+    
+    <section class="about-section">
+        <h2>About ShopEase</h2>
+        <p>
+            ShopEase is a leading online store that brings top-quality products to your doorstep.
+            We aim to make online shopping easy, affordable, and enjoyable. Our mission is to connect 
+            customers with the best, most exclusive collections, all year round.
+        </p>
+        
+        <div class="middle-text" style="margin-top: 50px;">
+             <h2>Our <span>Mission</span></h2>
+        </div>
+        <p style="font-size: var(--p-font); max-width: 600px;">
+            To provide a seamless e-commerce experience driven by quality products, competitive pricing, and outstanding customer service.
+        </p>
+    </section>
+
+    <footer class="footer-section">
+        <p>&copy; 2025 ShopEase | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
